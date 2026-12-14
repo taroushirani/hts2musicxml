@@ -9,13 +9,13 @@ Targets the label format that pysinsy / Sinsy produces for Japanese
 are accepted.
 
 What gets rebuilt:
-  pitch, note length, rests, time signature (and changes), key signature,
+  pitch, note length, rests, time signature (and changes), key (major/minor),
   tempo (and changes), lyrics (phonemes -> kana), slurs/melismas, ties across
   barlines, dynamics, crescendo/decrescendo, accents, staccato, breath marks.
 
 What cannot be recovered (lost in the label conversion):
   kanji spelling, distinction of は/わ を/お ず/づ じ/ぢ etc., sharp vs flat
-  spelling (Sinsy always writes flats), major/minor, original tie notation,
+  spelling (Sinsy always writes flats), original tie notation,
   title/composer/layout, fermatas, grace notes, chords, ...
 
 Labels written by older pysinsy / xml2lab (and the original Sinsy):
