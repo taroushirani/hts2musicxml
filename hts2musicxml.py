@@ -416,8 +416,8 @@ def build_score(notes, args, table, maxlen):
             lyr, prev_vowel = note_lyric(n, prev_vowel, table, maxlen)
             if lyr:
                 obj.lyric = lyr
-            if any(r["phone"] == "br" for r in n["rows"]):
-                obj.articulations.append(articulations.BreathMark())
+        if any(r["phone"] == "br" for r in n["rows"]):
+            obj.articulations.append(articulations.BreathMark())
         part.insert(offset, obj)
         events.append((n, obj, offset))
         offset += dur
